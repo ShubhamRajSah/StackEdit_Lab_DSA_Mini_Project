@@ -1,0 +1,6 @@
+{
+  "name": "StackEdit Lab",
+  "description": "Interactive Undo/Redo Text Editor Stack Simulator, GCC-ready C implementation, academic DSA case study report, and PPT prompt workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

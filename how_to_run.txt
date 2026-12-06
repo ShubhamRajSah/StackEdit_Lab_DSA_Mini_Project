@@ -1,0 +1,29 @@
+1. Run the StackEdit Lab Web App (for Live Demo)
+Even though .env.example mentions GEMINI_API_KEY, the app's src/ code runs 100% locally in your browser without any API key.
+
+Install Node.js (v18+ LTS) if not already installed.
+
+Extract stackedit-lab.zip into a folder and open a terminal (PowerShell, Command Prompt, or VS Code Terminal) inside that folder.
+
+Install dependencies:
+
+Bash
+npm install
+Start the local server:
+
+Bash
+npm run dev
+Open in browser: Visit http://localhost:3000 to show your teacher the interactive Simulator (live Undo/Redo stack frames and TOP pointers), C Program, and Case Study tabs.
+
+2. Compile & Run the C Console Program (undo_redo_editor.c)
+If teacher also wants to see the ISO C11 implementation running in the terminal:
+
+Click Download .c File in the top-right corner of the web app to save undo_redo_editor.c.
+
+Compile with GCC:
+
+Bash
+gcc -Wall -Wextra -std=c11 undo_redo_editor.c -o editor
+Run the executable:
+
+Windows: editor.exe
